@@ -7,7 +7,7 @@ buildscript {
         gradlePluginPortal()
     }
     dependencies {
-        classpath 'org.kohsuke:github-api:1.330'
+        classpath 'org.kohsuke:github-api:1.331'
     }
 }
 plugins {
